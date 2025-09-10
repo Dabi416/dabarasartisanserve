@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O.Consultation</title>
+
+  <!-- Slick CSS -->
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #333; line-height: 1.6; }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 { color: #007bff; font-size: 22px; }
+    nav ul { list-style: none; display: flex; gap: 20px; }
+    nav ul li a { text-decoration: none; color: #333; font-weight: 500; }
+    nav ul li a:hover { color: #007bff; }
+    .btn {
+      background: #007bff; color: #fff; padding: 10px 20px;
+      border-radius: 6px; text-decoration: none; font-size: 14px; transition: 0.3s;
+    }
+    .btn:hover { opacity: 0.8; }
+
+    /* Hero */
+    .hero {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 60px 10%; background: #f9f9f9;
+    }
+    .hero-text { max-width: 50%; }
+    .hero-text h2 { font-size: 48px; margin: 20px 0; }
+    .hero-text h2 span { color: #007bff; }
+    .hero img { max-width: 400px; height: auto; }
+
+    /* Doctors Carousel */
+    .doctors { padding: 60px 10%; text-align: center; background: #fff; }
+    .doctor-card {
+      border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff;
+      margin: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .doctor-card img { width: 100%; height: 250px; object-fit: cover; }
+    .doctor-card .content { padding: 15px; text-align: left; }
+    .doctor-card h3 { margin-bottom: 5px; }
+    .doctor-card p { font-size: 14px; margin-bottom: 10px; }
+
+    /* Testimonials Carousel */
+    .testimonials { padding: 60px 10%; text-align: center; background: #f9f9f9; }
+    .testimonial {
+      background: #fff; padding: 30px; border-radius: 8px; margin: 15px;
+      border: 1px solid #eee; box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    .testimonial p { font-size: 16px; font-style: italic; margin-bottom: 15px; }
+    .testimonial h4 { color: #007bff; font-weight: bold; }
+
+    /* Newsletter */
+    .newsletter { background: #007bff; color: #fff; text-align: center; padding: 50px 10%; }
+    .newsletter input {
+      padding: 10px; border-radius: 4px; border: none; margin-right: 10px;
+      width: 250px; max-width: 80%;
+    }
+    .newsletter button {
+      padding: 10px 20px; border: none; border-radius: 4px;
+      background: #fff; color: #007bff; font-weight: bold; cursor: pointer;
+    }
+
+    /* Footer */
+    footer { background: #111; color: #ccc; padding: 40px 10%; }
+    footer .footer-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+    }
+    footer h3 { color: #fff; margin-bottom: 15px; }
+    footer a {
+      display: block; text-decoration: none; color: #ccc;
+      margin-bottom: 8px; font-size: 14px;
+    }
+    footer a:hover { color: #007bff; }
+    footer p { text-align: center; margin-top: 20px; font-size: 14px; }
+
+    /* Slick Arrows */
+    .slick-prev:before, .slick-next:before { color: #007bff; font-size: 24px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>O.Consultation</h1>
+    <nav>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Our Service</a></li>
+        <li><a href="#">The Team</a></li>
+        <li><a href="#">Patients</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="btn">Get in touch</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <p>Meet With</p>
+      <h2>Our Best <span>Doctors Online</span></h2>
+      <p>Performance comparison astonished on an. Supported allowance we.</p>
+      <a href="#" class="btn">Schedule Appointment</a>
+      <a href="#" class="btn" style="background:#333;">Learn More</a>
+    </div>
+    <img src="images/babae.png" alt="Doctor">
+  </section>
+
+  <!-- Doctors Carousel -->
+  <section class="doctors">
+    <h2>Our Best Doctors</h2>
+    <div class="doctor-carousel">
+      <div class="doctor-card">
+        <img src="https://i.ibb.co/D8XhNnk/doctor1.jpg" alt="Doctor">
+        <div class="content">
+          <h3>Dr. Andrew</h3>
+          <p>(Surgeon)</p>
+          <p>Expert in surgical excellence and patient care.</p>
+          <a href="#" class="btn">Schedule</a>
+          <a href="#" class="btn" style="background:#333;">Details</a>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <img src="https://i.ibb.co/Cb2Zc3m/doctor2.jpg" alt="Doctor">
+        <div class="content">
+          <h3>Dr. Brown</h3>
+          <p>(Oncologist)</p>
+          <p>Specialist in cancer treatments and therapies.</p>
+          <a href="#" class="btn">Schedule</a>
+          <a href="#" class="btn" style="background:#333;">Details</a>
+        </div>
+      </div>
+      <div class="doctor-card">
+        <img src="https://i.ibb.co/tHBgR2M/doctor3.jpg" alt="Doctor">
+        <div class="content">
+          <h3>Dr. Shaun</h3>
+          <p>(Surgeon)</p>
+          <p>Dedicated to patient success and care excellence.</p>
+          <a href="#" class="btn">Schedule</a>
+          <a href="#" class="btn" style="background:#333;">Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Carousel -->
+  <section class="testimonials">
+    <h2>What Clients Say About Us</h2>
+    <div class="testimonial-carousel">
+      <div class="testimonial">
+        <p>“Excellent service and care. Highly recommend.”</p>
+        <h4>- Paul</h4>
+      </div>
+      <div class="testimonial">
+        <p>“Doctors are professional and compassionate.”</p>
+        <h4>- Julian Vidal</h4>
+      </div>
+      <div class="testimonial">
+        <p>“Great experience, smooth consultation process.”</p>
+        <h4>- Fabian Vidal</h4>
+      </div>
+      <div class="testimonial">
+        <p>“Fast appointments and wonderful doctors!”</p>
+        <h4>- Maria Lopez</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Subscribe to get updated</h2>
+    <p>Join our newsletter for the latest healthcare updates.</p>
+    <form>
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Get Started</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>O.Consultation</h3>
+        <p>Automate your entire healthcare hiring, onboarding and compliance with technology.</p>
+      </div>
+      <div>
+        <h3>CATEGORIES</h3>
+        <a href="#">Doctors</a>
+        <a href="#">Nursing Staff</a>
+        <a href="#">Medicines</a>
+        <a href="#">Billing Info</a>
+        <a href="#">Support</a>
+      </div>
+      <div>
+        <h3>ABOUT</h3>
+        <a href="#">About Us</a>
+        <a href="#">Partnerships</a>
+        <a href="#">Finance Experts</a>
+        <a href="#">Project Manager</a>
+        <a href="#">The Team</a>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+    <p>Copyright © 2025 All rights reserved O.Consultation</p>
+  </footer>
+
+  <!-- jQuery + Slick JS -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      // Doctors Carousel
+      $('.doctor-carousel').slick({
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        arrows: true,
+        dots: true,
+        responsive: [
+          { breakpoint: 1024, settings: { slidesToShow: 2 } },
+          { breakpoint: 768, settings: { slidesToShow: 1 } }
+        ]
+      });
+
+      // Testimonials Carousel
+      $('.testimonial-carousel').slick({
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 4000,
+        arrows: true,
+        dots: true,
+        adaptiveHeight: true
+      });
+    });
+  </script>
+</body>
+</html>
